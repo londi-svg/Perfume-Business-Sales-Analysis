@@ -1,0 +1,232 @@
+Order ID;Customer Name;Perfume Name;Unit Price;Quantity Sold;Total Price;Order Date
+1;Alice SMITH;Floral Delight;50;2;100;06/01/2025
+2;Zama zungu;Ocean Breeze;45;1;45;06/01/2025
+;;;;;;
+3;Carol white;Spicy Cinnamon;30;3;90;06/02/2025
+4;Jojo TANK;Elegant Rose;55;4;220;06/02/2025
+5;Maria Zuma;Citrus Splash;40;1;40;06/03/2025
+;;;;;;
+6;Frank BROWN;Vanilla Dream;;2;70;06/03/2025
+7;Grace GREEN;Tropical Paradise;60;3;180;06/04/2025
+8;Henry Adams;Mystique;70;1;70;06/04/2025
+;;;;;;
+9;Ivy Clark;Night Blossom;55;2;110;06/05/2025
+;;;;;;
+10;Jack Turner;Dreamy Woods;40;3;120;06/05/2025
+11;Kelly Mitchell;Soft Petals;65;1;65;06/06/2025
+;;;;;;
+12;Luke Harris;Wild Flower;0;5;150;06/06/2025
+13;Jojo Tank;Midnight Kiss;50;1;50;06/07/2025
+;;;;;;
+14;Nathan Hill;Secret Garden;45;2;90;06/07/2025
+15;Olivia lewis;Enchanted Woods;60;4;240;06/08/2025
+16;Bob Johnson;Soft Petals;65;1;65;06/08/2025
+;;;;;;
+17;Carol White;Floral Delight;50;2;100;06/08/2025
+18;Peter Van Kyk;Ocean Breeze;45;9;405;06/09/2025
+19;Emma WONG;Spicy Cinnamon;30;6;180;06/12/2025
+20;Jojo TANK;Elegant Rose;;3;165;06/12/2025
+21;Maria Zuma;Citrus Splash;40;2;80;06/12/2025
+22;Mia robinson;Soft Petals;65;1;65;06/12/2025
+23;David Lee;Tropical Paradise;60;2;120;06/12/2025
+24;Emma WONG;Tropical Paradise;60;5;300;06/12/2025
+25;Mia Robinson;Mystique;70;7;490;06/12/2025
+26;Nathan hill;Night Blossom;55;2;110;06/12/2025
+27;Olivia Lewis;Dreamy Woods;40;3;120;06/12/2025
+28;Maria Zuma;Soft Petals;65;2;130;06/12/2025
+29;Frank brown;Spicy Cinnamon;30;2;;06/12/2025
+30;Grace Green;Elegant Rose;55;4;220;06/13/2025
+;;;;;;
+31;Mia robinson;Citrus Splash;40;8;320;06/13/2025
+;;;;;;
+32;Nathan Hill;Secret Garden;45;5;225;06/13/2025
+;;;;;;
+33;Olivia Lewis;Enchanted Woods;60;2;120;06/13/2025
+34;Maria Zuma;Wild Flower;30;1;30;06/13/2025
+35;Jojo Tank;Midnight Kiss;50;1;50;06/13/2025
+36;Frank BROWN;Secret Garden;45;1;45;06/13/2025
+37;Grace Green;Tropical Paradise;60;2;120;06/14/2025
+38;Jojo Tank;Spicy Cinnamon;;1;30;06/14/2025
+39;Maria Zuma;Elegant Rose;55;3;165;06/14/2025
+40;Carol White;Citrus Splash;40;3;120;06/14/2025
+41;David Lee;Tropical Paradise;60;2;120;06/14/2025
+42;Emma Wong;Mystique;70;5;350;06/14/2025
+;;;;;;
+43;Frank Brown;Night Blossom;55;3;165;06/14/2025
+44;Grace GREEN;Dreamy Woods;40;1;40;06/14/2025
+45;Henry Adams;Soft Petals;65;2;;06/14/2025
+46;Jojo Tank;Floral Delight;50;1;50;06/14/2025
+47;Maria Zuma;Ocean Breeze;45;2;90;06/14/2025
+48;Jojo Tank;Spicy Cinnamon;30;4;120;06/14/2025
+49;Bob Johnson;Elegant Rose;0;2;110;06/14/2025
+50;Carol White;Citrus Splash;40;1;40;06/14/2025
+51;David LEE;Midnight Kiss;50;3;150;06/14/2025
+52;Emma WONG;Secret Garden;45;2;90;06/14/2025
+53;Nathan Hill;Midnight Kiss;50;1;50;06/15/2025
+54;Olivia lewis;Secret Garden;45;1;45;06/15/2025
+55;Peter Van Kyk;Mystique;70;3;210;06/15/2025
+56;Chris Dladla;Mystique;70;4;280;06/15/2025
+57;Alice SMITH;Elegant Rose;55;2;110;06/15/2025
+58;Bob johnson;Wild Flower;30;2;60;06/16/2025
+59;Carol White;Midnight Kiss;50;2;100;06/16/2025
+60;Jack Turner;Secret Garden;45;1;45;06/16/2025
+61;Kelly Mitchell;Tropical Paradise;60;2;120;06/16/2025
+62;Luke Harris;Spicy Cinnamon;30;1;30;06/16/2025
+63;Nathan Hill;Elegant Rose;55;2;110;06/16/2025
+64;Olivia Lewis;Floral Delight;50;1;50;06/17/2025
+65;Bob Johnson;Ocean Breeze;45;3;135;06/17/2025
+;;;;;;
+66;Mduduzi Ndlovu;Spicy Cinnamon;30;2;60;06/17/2025
+67;Jojo Tank;Dreamy Woods;40;1;40;06/17/2025
+68;Maria ZUMA;Soft Petals;;2;;06/17/2025
+;;;;;;
+69;Jojo Tank;Elegant Rose;55;3;165;06/17/2025
+70;Bob Johnson;Ocean Breeze;45;8;360;06/17/2025
+71;Carol White;Midnight Kiss;50;5;250;06/17/2025
+;;;;;;
+;;;;;;
+72;David LEE;Mystique;70;2;;06/17/2025
+73;Emma Wong;Midnight Kiss;50;3;150;06/18/2025
+74;Jack Turner;Secret Garden;45;1;45;06/18/2025
+75;Kelly Mitchell;Enchanted Woods;60;2;120;06/18/2025
+76;Luke Harris;Secret Garden;45;1;45;06/18/2025
+77;Kelly Mitchell;Enchanted Woods;60;3;180;06/18/2025
+78;Luke Harris;Mystique;70;1;70;06/18/2025
+79;Jojo TANK;Midnight Kiss;50;1;50;06/18/2025
+80;Maria ZUMA;Secret Garden;45;1;45;06/18/2025
+81;Frank Brown;Tropical Paradise;60;2;120;06/18/2025
+82;Grace Green;Spicy Cinnamon;0;2;60;06/18/2025
+83;Henry Adams;Elegant Rose;55;2;110;06/18/2025
+85;Henry Adams;Tropical Paradise;60;2;120;06/19/2025
+86;Ivy Clark;Mystique;70;1;70;06/19/2025
+87;Jack Turner;Floral Delight;50;2;100;06/19/2025
+88;Jojo TANK;Ocean Breeze;45;1;;06/19/2025
+89;Maria Zuma;Spicy Cinnamon;;4;120;06/19/2025
+90;Jojo tank;Citrus Splash;40;2;80;06/20/2025
+;;;;;;
+91;Bob Johnson;Floral Delight;50;3;150;06/20/2025
+;;;;;;
+92;Carol White;Mystique;70;1;70;06/20/2025
+;;;;;;
+93;David LEE;Citrus Splash;40;2;80;06/20/2025
+;;;;;;
+94;Emma Wong;Midnight Kiss;50;1;50;06/20/2025
+;;;;;;
+95;Jack Turner;Secret Garden;45;2;90;06/20/2025
+;;;;;;
+96;Kelly Mitchell;Enchanted Woods;60;1;60;06/20/2025
+;;;;;;
+97;Grace Green;Wild Flower;30;3;90;06/20/2025
+;;;;;;
+98;Henry Adams;Midnight Kiss;50;3;150;06/20/2025
+99;Ivy Clark;Secret Garden;45;2;90;06/20/2025
+100;Jack Turner;Mystique;70;2;140;06/20/2025
+101;Bob Johnson;Spicy Cinnamon;30;2;60;06/21/2025
+102;Carol White;Elegant Rose;55;1;55;06/21/2025
+103;Walter mshwane;Midnight Kiss;50;2;100;06/21/2025
+104;Nathan Hill;Elegant Rose;;3;165;06/21/2025
+105;Olivia lewis;Dreamy Woods;40;2;80;06/21/2025
+106;Bob Johnson;Soft Petals;65;2;130;06/21/2025
+107;Jojo Tank;Floral Delight;50;2;100;06/21/2025
+108;Maria Zuma;Floral Delight;50;1;50;06/21/2025
+109;Frank BROWN;Ocean Breeze;45;1;45;06/21/2025
+110;Grace Green;Spicy Cinnamon;30;2;60;06/21/2025
+111;Henry adams;Citrus Splash;0;1;40;06/21/2025
+112;Jojo Tank;Secret Garden;45;2;90;06/21/2025
+113;Maria ZUMA;Enchanted Woods;60;2;120;06/21/2025
+;;;;;;
+114;Jojo TANK;Wild Flower;30;2;60;06/21/2025
+115;Bob johnson;Midnight Kiss;50;1;50;06/21/2025
+116;Carol White;Secret Garden;45;2;90;06/22/2025
+117;David LEE;Tropical Paradise;60;3;180;06/22/2025
+118;Emma WONG;Spicy Cinnamon;30;1;30;06/22/2025
+119;Grace Green;Elegant Rose;55;2;110;06/22/2025
+120;Henry Adams;Citrus Splash;40;2;80;06/22/2025
+121;Peter Van Kyk;Tropical Paradise;60;1;60;06/22/2025
+122;Jack Turner;Mystique;70;1;70;06/22/2025
+;;;;;;
+123;Bob Johnson;Citrus Splash;40;1;40;06/22/2025
+124;Carol WHITE;Midnight Kiss;50;3;150;06/22/2025
+125;Jack Turner;Secret Garden;45;3;135;06/22/2025
+126;Kelly Mitchell;Enchanted Woods;;3;180;06/22/2025
+127;Luke Harris;Citrus Splash;40;3;120;06/23/2025
+128;Kelly Mitchell;Wild Flower;30;3;90;06/23/2025
+129;Luke Harris;Midnight Kiss;50;2;100;06/23/2025
+130;Jojo TANK;Secret Garden;45;2;90;06/23/2025
+131;Maria Zuma;Tropical Paradise;60;1;60;06/23/2025
+132;Jojo Tank;Spicy Cinnamon;30;4;120;06/23/2025
+133;Bob Johnson;Elegant Rose;55;2;110;06/23/2025
+134;Carol WHITE;Citrus Splash;40;2;80;06/23/2025
+135;David Lee;Floral Delight;50;2;100;06/23/2025
+136;Emma WONG;Ocean Breeze;45;5;225;06/24/2025
+137;Mashudu Lutete;Spicy Cinnamon;30;2;60;06/24/2025
+138;Noxolo Hlungwane;Floral Delight;50;3;150;06/24/2025
+139;Nathan Hill;Mystique;70;3;210;06/24/2025
+140;Olivia Lewis;Secret Garden;;2;90;06/24/2025
+141;Bob Johnson;Enchanted Woods;60;1;60;06/24/2025
+;;;;;;
+142;Siyabonga Duma;Wild Flower;30;4;120;06/24/2025
+143;Alice Smith;Midnight Kiss;50;1;50;06/24/2025
+144;Bob Johnson;Secret Garden;45;2;90;06/24/2025
+145;Carol White;Tropical Paradise;60;3;180;06/24/2025
+146;Jack Turner;Spicy Cinnamon;30;2;;06/25/2025
+147;Kelly Mitchell;Elegant Rose;55;2;110;06/25/2025
+148;Peter Van Kyk;Citrus Splash;40;1;40;06/25/2025
+149;Jojo Tank;Tropical Paradise;60;1;60;06/25/2025
+150;Maria ZUMA;Mystique;70;1;70;06/25/2025
+151;Jojo Tank;Wild Flower;30;1;30;06/25/2025
+152;Bob Johnson;Midnight Kiss;0;1;50;06/25/2025
+153;Carol WHITE;Secret Garden;45;2;90;06/25/2025
+;;;;;;
+154;David Lee;Tropical Paradise;60;1;60;06/25/2025
+155;Emma Wong;Spicy Cinnamon;30;1;30;06/25/2025
+156;David LEE;Elegant Rose;55;1;55;06/25/2025
+157;Emma Wong;Midnight Kiss;50;2;100;06/26/2025
+;;;;;;
+158;Nathan Hill;Secret Garden;45;1;45;06/26/2025
+159;Olivia Lewis;Enchanted Woods;60;1;60;06/26/2025
+160;Bob Johnson;Floral Delight;50;1;50;06/26/2025
+161;Alice Smith;Ocean Breeze;0;2;90;06/26/2025
+;;;;;;
+162;Bob Johnson;Spicy Cinnamon;30;1;30;06/26/2025
+163;Carol White;Citrus Splash;40;1;40;06/26/2025
+164;Jack Turner;Secret Garden;45;3;135;06/26/2025
+165;Kelly Mitchell;Enchanted Woods;60;1;60;06/26/2025
+166;Luke Harris;Wild Flower;30;1;30;06/27/2025
+;;;;;;
+167;Maria Zuma;Midnight Kiss;50;2;100;06/27/2025
+168;Jojo TANK;Secret Garden;45;1;45;06/27/2025
+169;Bob Johnson;Tropical Paradise;60;1;60;06/27/2025
+170;Carol WHITE;Spicy Cinnamon;30;2;60;06/27/2025
+171;David Lee;Elegant Rose;55;2;110;06/27/2025
+172;Jack Turner;Citrus Splash;40;2;80;06/27/2025
+173;Kelly Mitchell;Tropical Paradise;;1;60;06/27/2025
+174;Luke Harris;Mystique;70;2;140;06/28/2025
+175;Refilwe BANDA;Spicy Cinnamon;30;1;30;06/28/2025
+176;Peter Van Kyk;Citrus Splash;40;2;80;06/28/2025
+177;Carol White;Secret Garden;45;1;45;06/28/2025
+178;Jack Turner;Enchanted Woods;60;1;60;06/28/2025
+179;Kelly Mitchell;Spicy Cinnamon;30;5;150;06/28/2025
+180;Luke Harris;Elegant Rose;55;2;110;06/28/2025
+181;Maria Zuma;Enchanted Woods;60;1;60;06/28/2025
+182;Frank BROWN;Citrus Splash;40;2;80;06/28/2025
+183;Grace Green;Wild Flower;30;3;90;06/28/2025
+184;Siyabonga DUMA;Midnight Kiss;50;3;150;06/29/2025
+185;Carol White;Secret Garden;;3;135;06/29/2025
+186;David LEE;Tropical Paradise;60;1;60;06/29/2025
+187;Emma Wong;Mystique;70;1;70;06/29/2025
+188;Kelly Mitchell;Citrus Splash;40;3;;06/29/2025
+189;Siyabonga Duma;Midnight Kiss;0;3;;06/29/2025
+190;Peter Van Kyk;Secret Garden;45;3;135;06/30/2025
+191;Carol White;Enchanted Woods;60;3;180;06/30/2025
+192;Carol White;Enchanted Woods;60;1;60;06/30/2025
+193;David Lee;Citrus Splash;40;1;40;06/30/2025
+;;;;;;
+194;Emma WONG;Wild Flower;30;1;30;06/30/2025
+195;Siyabonga Duma;Midnight Kiss;50;1;50;06/30/2025
+196;Jack Turner;Secret Garden;;1;45;06/30/2025
+;;;;;;
+197;Peter Van Kyk;Tropical Paradise;60;4;240;06/30/2025
+198;Jack Turner;Elegant Rose;55;1;55;06/30/2025
+199;Kelly mitchell;Dreamy Woods;40;5;200;06/30/2025
+200;Luke harris;Dreamy Woods;40;1;40;06/30/2025
